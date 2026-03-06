@@ -55,12 +55,14 @@ async function saveState(state: CheckinState): Promise<void> {
 async function getGoals(): Promise<string[]> {
   // Load from your persistence layer
   // Example: Supabase, JSON file, etc.
-  return ["Finish video edit by 5pm", "Review PR"];
+  // TODO: Load from Supabase memory table
+  return [];
 }
 
 async function getCalendarContext(): Promise<string> {
   // What's coming up today?
-  return "Next event: Team call in 2 hours";
+  // TODO: Connect Google Calendar API or MCP tool
+  return "";
 }
 
 async function getLastActivity(): Promise<string> {
