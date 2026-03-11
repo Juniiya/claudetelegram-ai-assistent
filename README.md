@@ -4,8 +4,6 @@ A personal AI assistant on Telegram powered by Claude Code.
 
 You message it. Claude responds. Text, photos, documents, voice. It remembers across sessions, checks in proactively, and runs in the background.
 
-**Created by [Goda Go](https://youtube.com/@GodaGo)** | [AI Productivity Hub Community](https://skool.com/autonomee)
-
 ```
 You ──▶ Telegram ──▶ Relay ──▶ Claude Code CLI ──▶ Response
                                     │
@@ -148,26 +146,11 @@ GROQ_API_KEY=           # For Groq (free at console.groq.com)
 
 # Note: OpenAI key for embeddings is stored in Supabase
 # (Edge Function secrets), not in this .env file.
+
 ```
-
-## What's Next
-
-This relay is step one. It works standalone, forever. But it's also the foundation for something much bigger.
-
-200+ builders are running the full version right now — their AI calls them when something is urgent, runs board meetings with six specialized agents, sends emails with approval buttons, and never goes offline.
-
-The key: it's not just about features. It's about **mastering Claude Code** — CLAUDE.md files, MCP servers, hooks, skills. That's what turns a chatbot into real AI infrastructure. The community and course teach you that.
-
-**[Read the full story → WHATS-NEXT.md](WHATS-NEXT.md)**
-
-**Free course (6 lessons):** [autonomee.ai/telegram-bot-course](https://autonomee.ai/telegram-bot-course)
-**Subscribe on YouTube:** [youtube.com/@GodaGo](https://youtube.com/@GodaGo)
-**Join the community:** [skool.com/autonomee](https://skool.com/autonomee)
 
 ## License
 
 MIT — Take it, customize it, make it yours.
 
----
 
-Built by [Goda Go](https://youtube.com/@GodaGo)
